@@ -1,2 +1,3 @@
-# ECHO--inspired-type-2-diabetes-wireless-electronic-treatment-implant-device.
-An ESP32-based closed-loop glucose regulation simulation inspired by ETH Zurich's electrocatalytic ECHO research.
+# Research and Scientific Background
+
+Read `ETH_ZURICH_RESEARCH.md` for a concise overview of the original publication, its high-level concept, and the explicit differences between that research and the ECHO-X student simulation.
